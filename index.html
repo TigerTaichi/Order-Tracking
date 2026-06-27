@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Global Express Logistics shipment tracking portal">
+
+    <title>
+        Track Shipment | Global Express Logistics
+    </title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+    <main class="search-page">
+
+        <section class="hero-card">
+
+            <div class="logo-container">
+
+                <div class="logo-icon">
+                    📦
+                </div>
+
+                <div>
+
+                    <h1 class="company-name">
+                        Global Express Logistics
+                    </h1>
+
+                    <p class="company-tagline">
+                        Secure International Shipment Tracking
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="tracking-box">
+
+                <h2>
+                    Track Your Shipment
+                </h2>
+
+                <p class="tracking-description">
+                    Enter your Global Express Logistics
+                    tracking number below.
+                </p>
+
+                <form id="trackingForm">
+
+                    <label for="trackingNumber">
+                        Tracking Number:
+                    </label>
+
+                    <input
+                        type="text"
+                        id="trackingNumber"
+                        maxlength="20"
+                        placeholder="Example: GEL20267348A"
+                        autocomplete="off"
+                        required>
+
+                    <button type="submit">
+
+                        Track Package
+
+                    </button>
+
+                </form>
+
+  
+                <div id="loadingSpinner" class="loading-spinner">
+
+                    Searching shipment...
+                </div> 
+
+
+                <p
+                   id="errorMessage"
+                   class="error-message">
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            Global Express Logistics
+        </p>
+
+        <p>
+            Secure International Shipment Tracking
+        </p>
+
+        <p>
+            © 2013 Global Express Logistics
+        </p>
+
+    </footer>
+
+    <script src="shipments.js"></script>
+
+    <script src="search.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Track your shipment with Global Express Logistics">
+
+    <title>
+        Track Shipment | Global Express Logistics
+    </title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+<header class="site-header">
+
+    <div class="logo">
+
+        <span class="logo-icon">📦</span>
+
+        <div>
+
+            <h1>Global Express Logistics</h1>
+
+            <p>Secure International Shipment Tracking</p>
+
+        </div>
+
+    </div>
+
+</header>
+
+<main class="tracking-page">
+
+    <!-- STATUS BANNER -->
+
+    <section id="statusBanner"
+             class="status-banner">
+    </section>
+
+    <!-- TRACKING SUMMARY -->
+
+    <section class="card">
+
+        <h2>
+            Tracking Summary
+        </h2>
+
+        <div class="summary-grid">
+
+            <div>
+
+                <span class="label">
+                    Tracking Number
+                </span>
+
+                <p id="trackingNumber"></p>
+
+            </div>
+
+            <div>
+
+                <span class="label">
+                    Current Status
+                </span>
+
+                <p id="currentStatus"></p>
+
+            </div>
+
+            <div>
+
+                <span class="label">
+                    Estimated Delivery Date
+                </span>
+
+                <p id="estimatedDelivery"></p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PACKAGE INFORMATION -->
+
+    <section class="card">
+
+        <h2>
+            Package Information
+        </h2>
+
+        <div class="summary-grid">
+
+            <div>
+
+                <span class="label">
+                    Weight
+                </span>
+
+                <p id="weight"></p>
+
+            </div>
+
+            <div>
+
+                <span class="label">
+                    Service
+                </span>
+
+                <p id="service"></p>
+
+            </div>
+
+            <div>
+
+                <span class="label">
+                    Origin
+                </span>
+
+                <p id="origin"></p>
+
+            </div>
+
+            <div>
+
+                <span class="label">
+                    Destination
+                </span>
+
+                <p id="destination"></p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROGRESS -->
+
+    <section class="card">
+
+        <h2>
+            Shipment Progress
+        </h2>
+
+        <div class="progress-wrapper">
+
+            <div class="progress-bar">
+
+                <div
+                    id="progressFill"
+                    class="progress-fill">
+                </div>
+
+            </div>
+
+            <p id="progressText"></p>
+
+        </div>
+
+    </section>
+
+    <!-- ROUTE MAP -->
+
+    <section class="card">
+
+        <h2>
+            Shipment Route
+        </h2>
+
+        <div id="routeMap"
+             class="route-map">
+        </div>
+
+    </section>
+
+    <!-- TIMELINE -->
+
+    <section class="card">
+
+        <h2>
+            Shipment History
+        </h2>
+
+        <div id="timeline">
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <p>
+        Global Express Logistics
+    </p>
+
+    <p>
+        Secure International Shipment Tracking
+    </p>
+
+    <p>
+        © 2013 Global Express Logistics
+    </p>
+
+</footer>
+
+<script src="shipments.js"></script>
+    
+<script src="tracker.js"></script>
+
+</body>
+
+</html>

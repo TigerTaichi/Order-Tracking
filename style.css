@@ -1,0 +1,488 @@
+//style.css
+/*
+|--------------------------------------------------------------------------
+| RESET
+|--------------------------------------------------------------------------
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:
+        "Segoe UI",
+        Tahoma,
+        Geneva,
+        Verdana,
+        sans-serif;
+
+    background: #f5f7fa;
+
+    color: #222;
+
+    line-height: 1.5;
+}
+
+/*
+|--------------------------------------------------------------------------
+| HEADER
+|--------------------------------------------------------------------------
+*/
+
+.site-header {
+    background: #0a4da2;
+
+    color: white;
+
+    padding: 20px;
+}
+
+.logo {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    max-width: 1200px;
+
+    margin: auto;
+}
+
+.logo-icon {
+    font-size: 2rem;
+}
+
+.logo h1 {
+    font-size: 1.4rem;
+}
+
+.logo p {
+    font-size: 0.9rem;
+
+    opacity: 0.9;
+}
+
+/*
+|--------------------------------------------------------------------------
+| HOMEPAGE
+|--------------------------------------------------------------------------
+*/
+
+.search-page {
+    min-height: 80vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 30px;
+}
+
+.hero-card {
+    width: 100%;
+
+    max-width: 650px;
+
+    background: white;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 5px 20px
+        rgba(0,0,0,0.08);
+
+    padding: 35px;
+}
+
+.company-name {
+    font-size: 1.6rem;
+}
+
+.company-tagline {
+    color: #666;
+
+    margin-top: 4px;
+}
+
+.tracking-box {
+    margin-top: 30px;
+}
+
+.tracking-box h2 {
+    margin-bottom: 10px;
+}
+
+.tracking-description {
+    color: #666;
+
+    margin-bottom: 20px;
+}
+
+.tracking-box input {
+    width: 100%;
+
+    padding: 15px;
+
+    border: 1px solid #d6d6d6;
+
+    border-radius: 8px;
+
+    font-size: 1rem;
+}
+
+.tracking-box button {
+    width: 100%;
+
+    margin-top: 15px;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #0a4da2;
+
+    color: white;
+
+    font-size: 1rem;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.tracking-box button:hover {
+    background: #083a79;
+}
+
+.error-message {
+    margin-top: 12px;
+
+    color: #d62828;
+}
+
+/*
+|--------------------------------------------------------------------------
+| TRACKING PAGE
+|--------------------------------------------------------------------------
+*/
+
+.tracking-page {
+    max-width: 1100px;
+
+    margin: 30px auto;
+
+    padding: 0 20px;
+}
+
+.card {
+    background: white;
+
+    border-radius: 12px;
+
+    padding: 25px;
+
+    margin-bottom: 20px;
+
+    box-shadow:
+        0 3px 12px
+        rgba(0,0,0,0.06);
+}
+
+.card h2 {
+    margin-bottom: 20px;
+
+    color: #0a4da2;
+}
+
+/*
+|--------------------------------------------------------------------------
+| STATUS BANNER
+|--------------------------------------------------------------------------
+*/
+
+.status-banner {
+    padding: 18px;
+
+    border-radius: 12px;
+
+    margin-bottom: 20px;
+
+    font-weight: 600;
+
+    font-size: 1.1rem;
+}
+
+.status-transit {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+.status-processing {
+    background: #fff8e1;
+    color: #ef6c00;
+}
+
+.status-out {
+    background: #e3f2fd;
+    color: #1565c0;
+}
+
+.status-delivered {
+    background: #e8f5e9;
+    color: #1b5e20;
+}
+
+/*
+|--------------------------------------------------------------------------
+| SUMMARY GRID
+|--------------------------------------------------------------------------
+*/
+
+.summary-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 20px;
+}
+
+.label {
+    display: block;
+
+    color: #777;
+
+    margin-bottom: 6px;
+
+    font-size: 0.9rem;
+}
+
+.summary-grid p {
+    font-weight: 600;
+}
+
+/*
+|--------------------------------------------------------------------------
+| PROGRESS BAR
+|--------------------------------------------------------------------------
+*/
+
+.progress-bar {
+    height: 18px;
+
+    background: #e2e8f0;
+
+    border-radius: 999px;
+
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+
+    width: 0;
+
+    background: #0a4da2;
+
+    transition: width 0.4s ease;
+}
+
+#progressText {
+    margin-top: 12px;
+
+    font-weight: 600;
+}
+
+/*
+|--------------------------------------------------------------------------
+| ROUTE MAP
+|--------------------------------------------------------------------------
+*/
+
+.route-map {
+    text-align: center;
+}
+
+.route-stop {
+    font-weight: 600;
+
+    padding: 6px;
+}
+
+.route-arrow {
+    font-size: 1.3rem;
+
+    color: #0a4da2;
+}
+
+/*
+|--------------------------------------------------------------------------
+| USPS STYLE TIMELINE
+|--------------------------------------------------------------------------
+*/
+
+.timeline-item {
+    position: relative;
+
+    display: flex;
+
+    gap: 20px;
+
+    padding-bottom: 30px;
+}
+
+.timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+.timeline-dot {
+    width: 18px;
+
+    height: 18px;
+
+    border-radius: 50%;
+
+    flex-shrink: 0;
+
+    margin-top: 5px;
+}
+
+.timeline-dot.completed {
+    background: #1b8f3a;
+}
+
+.timeline-dot.pending {
+    background: #cfd8dc;
+}
+
+.timeline-item::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 8px;
+
+    top: 25px;
+
+    width: 2px;
+
+    height: calc(100% - 5px);
+
+    background: #d8d8d8;
+}
+
+.timeline-item:last-child::before {
+    display: none;
+}
+
+.timeline-content h3 {
+    font-size: 1rem;
+
+    margin-bottom: 5px;
+}
+
+.timeline-content p {
+    color: #666;
+
+    margin-bottom: 5px;
+}
+
+.timeline-time {
+    color: #444;
+
+    font-size: 0.9rem;
+}
+
+/*
+|--------------------------------------------------------------------------
+| FOOTER
+|--------------------------------------------------------------------------
+*/
+
+footer {
+
+    text-align: center;
+
+    padding: 30px 20px;
+
+    color: #666;
+
+    font-size: 0.9rem;
+}
+
+/*
+|--------------------------------------------------------------------------
+| MOBILE
+|--------------------------------------------------------------------------
+*/
+
+@media (max-width: 768px) {
+
+    .hero-card {
+        padding: 25px;
+    }
+
+    .logo {
+        flex-direction: row;
+    }
+
+    .company-name {
+        font-size: 1.2rem;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    .timeline-content h3 {
+        font-size: 0.95rem;
+    }
+
+}
+
+/*Added recommendations*/
+.return-btn {
+
+    display: inline-block;
+
+    margin-top: 25px;
+
+    padding: 14px 24px;
+
+    background: #0a4da2;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 8px;
+}
+
+.return-btn:hover {
+
+    background: #083a79;
+
+}
+
+.loading-spinner {
+
+    display: none;
+
+    margin-top: 15px;
+
+    text-align: center;
+
+    color: #0a4da2;
+
+    font-weight: 600;
+
+}
